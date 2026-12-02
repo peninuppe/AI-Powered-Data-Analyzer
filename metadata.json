@@ -1,0 +1,6 @@
+{
+  "name": "Customer Feedback Analyzer",
+  "description": "File-driven data analysis workbench that inspects uploaded source code, raw CSV, and cleaned CSV files to reconstruct cleaning pipelines, execute statistical analyses, render interactive visualizations, and generate PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
